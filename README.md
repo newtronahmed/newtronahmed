@@ -7,7 +7,7 @@
 ## 👨‍💻 About Me
 
 - 💻 Self-taught developer specializing in interactive and complex web applications
-- 🎓 Bachelor's degree in Agricultural Economics
+- 🎓 Pursing Msc Artificial Intelligence and Machine Learning
 - 🌱 Currently enrolled in Alx Africa Software Engineering program
 - 🚀 Passionate about continuous learning and becoming a world-class software engineer
 - 👀 Anime and sitcom enthusiast in my free time
@@ -18,10 +18,10 @@
 ```javascript
 const skills = {
     frontend: ['TypeScript', 'React', 'Next.js', 'Redux'],
-    backend: ['Node.js', 'Express', 'Laravel', 'Spring Boot'],
+    backend: ['Node.js', 'Express', 'Laravel', 'Spring Boot', 'Dotnet', 'Fastapi'],
     databases: ['MySQL', 'MongoDB'],
     tools: ['Git', 'vim', 'linux', 'Redux RTK'],
-    currentFocus: ['Microservices', 'Devops', 'Cloud Computing']
+    currentFocus: ['AI Engineering', 'Microservices','Cloud Computing', ]
 }
 ```
 
